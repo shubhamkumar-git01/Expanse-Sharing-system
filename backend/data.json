@@ -1,0 +1,43 @@
+{
+  "members": [
+    "Prateek",
+    "Harsh",
+    "Krishna",
+    "Aditya",
+    "Durgesh",
+    "saurabh",
+    "Shubham"
+  ],
+  "expenses": [
+    {
+      "paidBy": "Harsh",
+      "amount": 900,
+      "description": "Dinner"
+    },
+    {
+      "paidBy": "Krishna",
+      "amount": 600,
+      "description": "Movie"
+    },
+    {
+      "paidBy": "Aditya",
+      "amount": 400,
+      "description": "Samosa"
+    },
+    {
+      "paidBy": "Prateek",
+      "amount": 500,
+      "description": "samosa"
+    },
+    {
+      "paidBy": "saurabh",
+      "amount": 40,
+      "description": "77"
+    },
+    {
+      "paidBy": "Shubham",
+      "amount": 299,
+      "description": ""
+    }
+  ]
+}
